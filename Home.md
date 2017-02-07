@@ -1,4 +1,4 @@
-# Release History
+## Release History
 
 * [Wahlzeit 3.0](Wahlzeit 3.0)
 * Wahlzeit 2.0
